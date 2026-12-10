@@ -1,2 +1,2 @@
-Coloque aqui o avatar do assistente como `bot-avatar-placeholder.png` (quadrado, 256x256 px)
-ou altere BOT_AVATAR_URL em src/config/constants.ts.
+`bot-avatar.png`: avatar do assistente (quadrado, 256x256 px).
+Para trocar, substitua o arquivo ou altere BOT_AVATAR_URL em src/config/constants.ts.

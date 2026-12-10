@@ -1,4 +1,4 @@
-:HL["/aruafarma-demo/_next/static/chunks/0-nzrwjj5zlvf.css","style"]
+:HL["/aruafarma-demo/_next/static/chunks/2lic77rw19hi2.css","style"]
 :HC["/",""]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"jtH9rnhEjR7gP9G6HIXHh","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"gTJpWdIWpjM4mI7txC_ea","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
