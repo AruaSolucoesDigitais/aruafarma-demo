@@ -1,0 +1,4 @@
+:HL["/aruafarma-demo/_next/static/chunks/0-nzrwjj5zlvf.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
+0:{"b":"jtH9rnhEjR7gP9G6HIXHh","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
